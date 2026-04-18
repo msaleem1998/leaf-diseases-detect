@@ -1,11 +1,5 @@
 # 🌿 Leaf Disease Detection System
 
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.116.1-009688.svg?style=flat&logo=fastapi)](https://fastapi.tiangolo.com/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-FF4B4B.svg?style=flat&logo=streamlit)](https://streamlit.io/)
-[![Python](https://img.shields.io/badge/Python-3.8+-3776ab.svg?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![Groq](https://img.shields.io/badge/Groq-AI%20Powered-orange.svg?style=flat)](https://groq.com/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat)](LICENSE)
-
 An enterprise-grade AI-powered leaf disease detection system featuring a dual-interface architecture: a FastAPI backend service and an interactive Streamlit web application. Built with Meta's Llama Vision models via Groq API, this system provides accurate disease identification, severity assessment, and actionable treatment recommendations for agricultural and horticultural applications.
 
 ## System Demo
@@ -62,8 +56,6 @@ The **DiseaseAnalysisResult DataClass** serves as a structured container for dis
 
 ### 1. Repository Setup
 **Clone the repository:**
-- Run: git clone https://github.com/shukur-alom/leaf-diseases-detect.git
-- Navigate to: cd leaf-diseases-detect/Front
 
 **Create and activate virtual environment (recommended):**
 - Windows PowerShell: python -m venv venv then .\venv\Scripts\Activate.ps1
@@ -243,39 +235,7 @@ This project is optimized for Vercel with the included vercel.json configuration
 **Deploy to Heroku:**
 - Commands: heroku create your-app-name, heroku config:set GROQ_API_KEY=your_api_key, git push heroku main
 
-## 🔧 Advanced Configuration
 
-### Environment Variables Reference
-| Variable | Description | Required | Default Value | Example |
-|----------|-------------|----------|---------------|---------|
-| GROQ_API_KEY | Groq API authentication key | ✅ Yes | - | gsk_xxx... |
-| MODEL_NAME | AI model identifier | ❌ No | meta-llama/llama-4-scout-17b-16e-instruct | Custom model |
-| DEFAULT_TEMPERATURE | Model creativity (0.0-2.0) | ❌ No | 0.3 | 0.5 |
-| DEFAULT_MAX_TOKENS | Response length limit | ❌ No | 1024 | 2048 |
-
-### AI Model Configuration
-
-#### Temperature Settings:
-- **0.0-0.3**: Conservative, factual responses (recommended for medical applications)
-- **0.4-0.7**: Balanced creativity and accuracy
-- **0.8-2.0**: High creativity (not recommended for disease detection)
-
-#### Model Selection:
-**Current model:** meta-llama/llama-4-scout-17b-16e-instruct
-**Alternative models:** llama3-11b-vision-alpha, llama-3.2-90b-vision-preview (high-accuracy model)
-
-### Image Processing Optimization
-
-#### Supported Formats and Limits:
-- **Input Formats**: JPEG, PNG, WebP, BMP, TIFF
-- **Maximum Size**: 10MB per image
-- **Recommended Resolution**: 224x224 to 1024x1024 pixels
-- **Color Space**: RGB (automatic conversion from other formats)
-
-#### Performance Tuning:
-Optimize image for faster processing while maintaining quality by implementing size optimization in utils.py
-
-### Streamlit UI Customization
 
 #### Modify Visual Theme in main.py:
 Update the CSS styling for custom branding including background gradients, result card styling, colors, fonts, and layout modifications.
@@ -401,90 +361,5 @@ The analyze_leaf_image_base64 method follows these steps:
 - **Documentation**: Update README.md and docstrings for any changes
 - **Security**: Report security vulnerabilities privately via GitHub Security
 
-### Areas for Contribution
-- **🔬 Model Improvement**: Experiment with new AI models and techniques
-- **🎨 UI Enhancement**: Improve Streamlit interface design and usability
-- **⚡ Performance**: Optimize image processing and API response times
-- **🧪 Testing**: Expand test coverage and add integration tests
-- **📱 Mobile Support**: Enhance mobile device compatibility
-- **🌍 Internationalization**: Add support for multiple languages
-- **📊 Analytics**: Implement usage analytics and performance monitoring
-
-## 📝 License & Legal
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for complete terms and conditions.
-
-### Third-Party Acknowledgments
-- **Groq API**: AI inference platform
-- **Meta Llama Models**: Vision-language models
-- **FastAPI**: Modern web framework for APIs
-- **Streamlit**: Interactive web application framework
-- **Python Ecosystem**: NumPy, Pillow, and other supporting libraries
-
-## 📞 Support & Community
-
-### Getting Help
-- **📚 Documentation**: Complete guides in this README
-- **🐛 Bug Reports**: [GitHub Issues](https://github.com/shukur-alom/leaf-diseases-detect/issues)
-- **💡 Feature Requests**: [GitHub Discussions](https://github.com/shukur-alom/leaf-diseases-detect/discussions)
-- **👥 Community**: Join our developer community for collaboration
-
-### Professional Support
-- **Commercial Licensing**: Contact for enterprise deployment options
-- **Custom Development**: Specialized features and integrations available
-- **Training & Consulting**: AI model optimization and deployment guidance
-- **Technical Support**: Priority support packages for production deployments
-
-### Contact Information
-- **Project Maintainer**: [@shukur-alom](https://github.com/shukur-alom)
-- **Project Repository**: [leaf-diseases-detect](https://github.com/shukur-alom/leaf-diseases-detect)
-- **Issue Tracking**: GitHub Issues for bug reports and feature requests
-- **Email Support**: Available through GitHub contact options
-
-## 🔗 Related Resources & References
-
-### Academic Research
-- [Plant Disease Classification Dataset](https://www.kaggle.com/datasets/vipoooool/new-plant-diseases-dataset)
-- [Computer Vision in Agriculture: A Review](https://doi.org/10.1016/j.compag.2020.105589)
-- [Deep Learning for Plant Disease Detection](https://doi.org/10.3389/fpls.2019.01419)
-
-### APIs & Services
-- [PlantNet API](https://my.plantnet.org/) - Plant identification service
-- [Groq API Documentation](https://console.groq.com/docs) - AI inference platform
-- [Meta Llama Models](https://ai.meta.com/llama/) - Vision-language models
-
-### Open Source Projects
-- [Plant Disease Detection Models](https://github.com/topics/plant-disease-detection)
-- [Agricultural AI Tools](https://github.com/topics/precision-agriculture)
-- [Computer Vision Agriculture](https://github.com/topics/computer-vision-agriculture)
-
-## ⚡ Performance & Scalability
-
-### Current Benchmarks
-- **Response Time**: 2-5 seconds average analysis time
-- **Accuracy**: 85-95% across all disease categories
-- **Throughput**: 150+ concurrent analyses per minute
-- **Uptime**: 99.9% availability (production deployments)
-- **Image Support**: Up to 10MB per image, multiple formats
-
-### Scalability Features
-- **Stateless Architecture**: Horizontal scaling support
-- **Cloud-Native**: Optimized for serverless deployment
-- **Efficient Resource Usage**: Minimal memory footprint
-- **Load Balancing**: Multi-instance deployment ready
-- **Caching**: Response caching for improved performance
-
----
-
-<div align="center">
-
-**🌱 Empowering Agriculture Through AI-Driven Plant Health Solutions 🌱**
-
-![Plant Health](https://img.shields.io/badge/Plant%20Health-AI%20Powered-brightgreen?style=for-the-badge&logo=leaf)
-![Precision Agriculture](https://img.shields.io/badge/Precision%20Agriculture-Innovation-orange?style=for-the-badge&logo=agriculture)
-
-[🚀 **Live Demo**](https://leaf-diseases-detect5.streamlit.app) • [🐛 **Report Issues**](https://github.com/shukur-alom/leaf-diseases-detect/issues) • [💡 **Request Features**](https://github.com/shukur-alom/leaf-diseases-detect/discussions)
-
-**Star ⭐ this repository if it helped you protect your plants!**
 
 </div>
